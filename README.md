@@ -9,13 +9,14 @@ I’m current working to add more of my apps and utilities here to make updating
 ## Available Casks ##
 
 * [ASCII](https://smittytone.net/ascii/index.html)
-* dlist
+* [dlist](https://smittytone.net/dlist/index.html)
 * [imageprep](https://smittytone.net/imageprep/index.html)
 * [MNU](https://smittytone.net/mnu/index.html)
 * [pdfmaker](https://smittytone.net/pdfmaker/index.html)
 * [Squinter](https://smittytonne.net/squinter/index.html)
 * [The Valley](https://smittytone.net/valley/index.html)
 * [utitool](https://smittytone.net/utitool/index.html)
+* [word2text](https://smittytone.net/word2text/index.html)
 
 ## Installation ##
 
@@ -35,7 +36,7 @@ brew install --cask pdfmaker
 
 ### Troubleshooting ###
 
-If you have already installed *pdfnaker*, say, you will probably see the error:
+If you have already installed `pdfmaker`, say, you will probably see the error:
 
 ```
 It seems there is already a Binary at '/usr/local/bin/pdfmaker'.
@@ -57,8 +58,8 @@ Brew users do this as a matter of course — periodically run:
 brew update
 ```
 
-If Brew indicates there’s a new version of, say, *pdfmaker*, then run:
+If Brew indicates there’s a new version of, say, `pdfmaker`, then run:
 
 ```
-brew cask upgrade pdfmaker
+brew cask upgrade pdfmaker -y
 ```
